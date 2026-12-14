@@ -210,8 +210,8 @@
   </div>
 
   <div class="col-sm-9" style="position: relative;padding-right: 15px;padding-left: 20px;">
-    <div class="title"><a href="https://arxiv.org/abs/2601.22035">Thinking Out of Order: When Output Order Stops Reflecting Reasoning Order in Diffusion Language Models</a></div>
-    <div class="author"><strong>Longxuan Yu</strong>, Y Fu, S Zhang, H Liu, GV Steeg, Y Dong</div>
+    <div class="title"><a href="https://arxiv.org/abs/2601.22035">Ready, Fire, Aim: Understanding Dependency-Aligned Generation in Diffusion Language Models</a></div>
+    <div class="author"><strong>Longxuan Yu</strong>, Yu Fu, Shaorong Zhang, Siheng Xiong, Hui Liu, Mukund Varma T, Greg Ver Steeg, Yue Dong</div>
     <div class="periodical"><em>arXiv preprint arXiv:2601.22035, 2026.</em></div>
     <div class="links">
        <a href="https://arxiv.org/abs/2601.22035" class="btn btn-sm z-depth-0" target="_blank" rel="noopener noreferrer">arXiv</a>
