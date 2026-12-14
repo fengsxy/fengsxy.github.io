@@ -142,7 +142,7 @@
 <div class="pub-row">
 
   <div class="col-sm-3 abbr" style="position: relative;padding-right: 15px;padding-left: 15px;">
-    <img src="assets/img/d3im_scope.png" class="teaser img-fluid z-depth-1">
+    <img src="assets/img/revise-direct.svg" alt="D3IM + SCOPE corrects 2 + 3 = 6 to 2 + 3 = 5 by revising one token" style="height:auto;max-width:100%;object-fit:contain" class="teaser img-fluid z-depth-1">
     <abbr class="badge">arXiv 2026</abbr>
   </div>
 
