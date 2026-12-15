@@ -156,7 +156,10 @@ Small tools I built with vibe coding. More to come!
 
 ## Research Blog
 
-- [LoopUno: What Can Lossless Diffusion Drafting Buy in One Hour?](https://fengsxy.github.io/LoopUno/blog/) One hour of LoRA training brings lossless diffusion drafting to a looped agentic LLM, and function calls decode 2× faster. [Project page](https://fengsxy.github.io/LoopUno/) · [Code](https://github.com/fengsxy/LoopUno)
+- [**LoopUno: A Free Lunch for Speculating Looped Transformers**](https://fengsxy.github.io/LoopUno/blog/)<br>
+  **Longxuan Yu**, Siheng Xiong, and Greg Ver Steeg<br>
+  After an hour of LoRA training on eight A100s, Nanbeige4.2-3B could draft and verify its own tokens. On BFCL, it generated function calls 1.98× faster than standard autoregressive decoding.<br>
+  [Project page](https://fengsxy.github.io/LoopUno/) · [Code](https://github.com/fengsxy/LoopUno)
 
 ## Essay Blog
 
