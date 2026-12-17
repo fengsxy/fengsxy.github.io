@@ -26,6 +26,30 @@
 </li>
 
 
+<li id="latlm">
+<div class="pub-row">
+
+  <div class="col-sm-3 abbr" style="position: relative; padding-right: 15px; padding-left: 15px; min-width: 0;">
+    <div class="teaser" style="display: flex; flex-direction: column; align-items: center; max-width: 100%; box-sizing: border-box; padding-top: 22px; background: white;">
+      <img src="assets/img/latlm-fixed.png" style="height: 49px; object-fit: contain;" alt="A fixed schedule commits too early and gives a wrong answer in 14 rounds.">
+      <img src="assets/img/latlm-defer.png" style="height: 49px; object-fit: contain;" alt="LatLM defers the dependent token and answers correctly in 20 rounds.">
+    </div>
+    <abbr class="badge">ICLR 2027</abbr>
+  </div>
+
+  <div class="col-sm-9" style="position: relative;padding-right: 15px;padding-left: 20px;">
+    <div class="title"><a href="https://arxiv.org/abs/2610.23951">LatLM: Line-Parallel Language Models with Deferred Commitment</a></div>
+    <div class="author">Shaorong Zhang<sup>*</sup>, Shiyuan Li<sup>*</sup>, <strong>Longxuan Yu</strong>, Greg Ver Steeg <small>(* equal contribution)</small></div>
+    <div class="periodical"><em>International Conference on Learning Representations (ICLR), 2027.</em></div>
+    <div class="links">
+      <a href="https://arxiv.org/abs/2610.23951" class="btn btn-sm z-depth-0" target="_blank" rel="noopener noreferrer">arXiv</a>
+      <a href="https://openreview.net/forum?id=xakjdUSQA4" class="btn btn-sm z-depth-0" target="_blank" rel="noopener noreferrer">OpenReview</a>
+    </div>
+  </div>
+</div>
+</li>
+
+
 <li>
 <div class="pub-row">
 
