@@ -5,6 +5,27 @@
 
 <!-- Selected publications. Please refer to my <a href="https://scholar.google.com/citations?user=JQnsB8MAAAAJ&hl=en">Google Scholar</a> for a full paper list. -->
 
+<li id="dedit">
+<div class="pub-row">
+
+  <div class="col-sm-3 abbr" style="position: relative;padding-right: 15px;padding-left: 15px;">
+    <img src="assets/img/dedit.png" class="teaser img-fluid z-depth-1" style="object-fit: contain; box-sizing: border-box; padding-top: 22px; background: white;" alt="DEdit uses later draft tokens to repair an early error, extending the accepted prefix from 3 to 10 tokens in this example.">
+    <abbr class="badge">ICLR 2027</abbr>
+  </div>
+
+  <div class="col-sm-9" style="position: relative;padding-right: 15px;padding-left: 20px;">
+    <div class="title"><a href="https://arxiv.org/abs/2609.38510">DEdit: Iterative Draft Editing for Speculative Decoding</a></div>
+    <div class="author"><strong>Longxuan Yu</strong><sup>*</sup>, Bingsen Chen<sup>*</sup>, Peng Shi, Dongkyu Lee, Yi Xiang, Hideo Kobayashi, Sheng Zhang, Shuaichen Chang, Xing Niu, Zhuoyan Xu, Greg Ver Steeg, Jiarong Jiang <small>(* equal contribution)</small></div>
+    <div class="periodical"><em>International Conference on Learning Representations (ICLR), 2027.</em></div>
+    <div class="links">
+      <a href="https://arxiv.org/abs/2609.38510" class="btn btn-sm z-depth-0" target="_blank" rel="noopener noreferrer">arXiv</a>
+      <a href="https://openreview.net/forum?id=eC6P6sHuT2" class="btn btn-sm z-depth-0" target="_blank" rel="noopener noreferrer">OpenReview</a>
+    </div>
+  </div>
+</div>
+</li>
+
+
 <li>
 <div class="pub-row">
 
